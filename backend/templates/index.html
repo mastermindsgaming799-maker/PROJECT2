@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portable Penetration Testing Kit</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Portable Penetration Testing Kit</h1>
+        <p>Automated Network & Wireless Security Assessment</p>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Reconnaissance -->
+        <div class="card">
+            <h2>Reconnaissance</h2>
+            <input type="text" id="targetIP" placeholder="Enter Target IP">
+            <button onclick="startNmap()">Start Nmap Scan</button>
+        </div>
+
+        <!-- Wireless Attacks -->
+        <div class="card">
+            <h2>Wireless Attacks</h2>
+            <button onclick="wifiScan()">WiFi Scan</button>
+            <button onclick="deauthAttack()">Deauth Attack</button>
+        </div>
+
+        <!-- Exploitation Engine -->
+        <div class="card">
+            <h2>Exploitation Engine</h2>
+            <button onclick="runExploit()">Run Exploit Engine</button>
+        </div>
+
+        <!-- Reports -->
+        <div class="card">
+            <h2>Reports</h2>
+            <button onclick="generateReport()">Generate Report</button>
+        </div>
+
+        <!-- Output Section -->
+        <div class="output">
+            <h2>Status</h2>
+            <div id="loader" class="loader hidden"></div>
+            <pre id="outputBox">$ waiting for command...</pre>
+        </div>
+
+    </div> <!-- End container -->
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Portable Pentesting Kit | Educational Use Only</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
